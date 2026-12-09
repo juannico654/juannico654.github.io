@@ -281,6 +281,27 @@ h1 span {
     transform: scaleX(0.78) rotate(34deg);
 }
 
+.profile-photo-card {
+    position: relative;
+    z-index: 1;
+    width: min(310px, calc(100% - 56px));
+    height: 344px;
+    margin: 0;
+    overflow: hidden;
+    border: 8px solid rgba(255, 255, 255, 0.72);
+    border-radius: 18px;
+    box-shadow: 0 24px 60px rgba(31, 33, 30, 0.22);
+    transform: rotate(-2deg);
+}
+
+.profile-photo-card img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: 50% 38%;
+}
+
 .code-card {
     position: relative;
     z-index: 1;
