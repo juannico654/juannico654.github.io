@@ -869,7 +869,8 @@ a.contact-method:hover {
     flex: 0 0 32px;
     place-items: center;
     border-radius: 7px;
-    background: rgba(211, 243, 107, 0.13);
+    object-fit: cover;
+    background: rgba(255, 255, 255, 0.08);
     color: var(--lime);
     font-size: 10px;
     font-weight: 800;
