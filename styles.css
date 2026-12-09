@@ -760,10 +760,11 @@ h1 span {
 
 .contact {
     position: relative;
-    display: flex;
-    min-height: 325px;
+    display: grid;
+    min-height: 390px;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
     align-items: center;
-    justify-content: space-between;
+    gap: 42px;
     overflow: hidden;
     margin-bottom: 58px;
     padding: 45px 54px;
@@ -775,6 +776,7 @@ h1 span {
 .contact-copy {
     position: relative;
     z-index: 1;
+    min-width: 0;
 }
 
 .section-label-light {
@@ -804,6 +806,96 @@ h1 span {
     line-height: 1.65;
 }
 
+.contact-methods {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    min-width: 0;
+    gap: 8px;
+}
+
+.contact-method {
+    display: flex;
+    min-width: 0;
+    min-height: 54px;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 11px;
+    border: 1px solid rgba(255, 255, 255, 0.13);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.055);
+    color: #f8f8f1;
+    text-decoration: none;
+    transition: background 150ms ease, border-color 150ms ease;
+}
+
+a.contact-method:hover {
+    border-color: rgba(211, 243, 107, 0.5);
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.contact-method-icon {
+    display: grid;
+    width: 32px;
+    height: 32px;
+    flex: 0 0 32px;
+    place-items: center;
+    border-radius: 7px;
+    background: rgba(211, 243, 107, 0.13);
+    color: var(--lime);
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.contact-method-copy {
+    display: grid;
+    min-width: 0;
+    flex: 1 1 auto;
+    gap: 3px;
+}
+
+.contact-method-label {
+    color: #aeb5a8;
+    font-size: 8px;
+    font-weight: 750;
+    letter-spacing: 0.1em;
+}
+
+.contact-method-copy strong {
+    overflow: hidden;
+    color: #f8f8f1;
+    font-size: 11px;
+    font-weight: 650;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.contact-method-arrow {
+    flex: 0 0 auto;
+    color: var(--lime);
+    font-size: 14px;
+}
+
+.contact-method-actions {
+    display: flex;
+    flex: 0 0 auto;
+    gap: 6px;
+}
+
+.contact-method-actions a {
+    padding: 7px 8px;
+    border: 1px solid rgba(211, 243, 107, 0.32);
+    border-radius: 5px;
+    color: var(--lime);
+    font-size: 9px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.contact-method-actions a:hover {
+    background: rgba(211, 243, 107, 0.12);
+}
+
 .button-lime {
     background: var(--lime);
     color: #25291f;
@@ -811,47 +903,6 @@ h1 span {
 
 .button-lime:hover {
     background: #e0ff7b;
-}
-
-.contact-decoration {
-    position: absolute;
-    top: 50%;
-    right: 75px;
-    display: grid;
-    width: 260px;
-    height: 260px;
-    place-items: center;
-    transform: translateY(-50%);
-}
-
-.contact-orbit {
-    position: absolute;
-    width: 210px;
-    height: 210px;
-    border: 1px solid rgba(211, 243, 107, 0.28);
-    border-radius: 50%;
-    box-shadow:
-        0 0 0 24px rgba(211, 243, 107, 0.04),
-        0 0 0 48px rgba(211, 243, 107, 0.035);
-}
-
-.contact-star {
-    z-index: 1;
-    color: var(--lime);
-    font-size: 83px;
-    animation: slow-spin 24s linear infinite;
-}
-
-.contact-note {
-    position: absolute;
-    right: 7px;
-    bottom: 27px;
-    color: #aeb5a8;
-    font-family: Georgia, serif;
-    font-size: 13px;
-    font-style: italic;
-    line-height: 1.35;
-    transform: rotate(-8deg);
 }
 
 .site-footer {
@@ -872,12 +923,6 @@ h1 span {
 a:focus-visible {
     outline: 3px solid #7d68c4;
     outline-offset: 4px;
-}
-
-@keyframes slow-spin {
-    to {
-        transform: rotate(360deg);
-    }
 }
 
 @media (max-width: 850px) {
@@ -904,10 +949,6 @@ a:focus-visible {
         max-width: 470px;
     }
 
-    .contact-decoration {
-        right: 15px;
-        opacity: 0.62;
-    }
 }
 
 @media (max-width: 640px) {
@@ -991,21 +1032,33 @@ a:focus-visible {
     }
 
     .contact {
-        min-height: 355px;
+        grid-template-columns: 1fr;
+        gap: 28px;
+        min-height: 0;
         margin-bottom: 35px;
         padding: 34px 25px;
     }
 
-    .contact-decoration {
-        top: auto;
-        right: -74px;
-        bottom: -96px;
-        opacity: 0.38;
-        transform: scale(0.78);
-    }
-
     .contact-copy {
         max-width: 100%;
+    }
+
+    .contact-method {
+        gap: 9px;
+        padding: 8px;
+    }
+
+    .contact-method-copy strong {
+        font-size: 10px;
+    }
+
+    .contact-method-actions {
+        gap: 4px;
+    }
+
+    .contact-method-actions a {
+        padding: 7px 6px;
+        font-size: 8px;
     }
 
     .site-footer {
