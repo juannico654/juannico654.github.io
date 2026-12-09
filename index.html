@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f4ef">
+    <meta
+        name="description"
+        content="Portafolio de Nicolás Castillo, desarrollador de software en formación. Proyectos de aplicaciones web, automatización y datos."
+    >
+    <title>Nicolás Castillo | Portafolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-header">
+        <a class="wordmark" href="#inicio" aria-label="Inicio">
+            <span class="wordmark-icon" aria-hidden="true">NC</span>
+            <span>Nicolás Castillo</span>
+        </a>
+        <nav class="site-nav" aria-label="Navegación principal">
+            <a href="#sobre-mi">Sobre mí</a>
+            <a href="#proyectos">Proyectos</a>
+            <a class="nav-contact" href="#contacto">Contacto <span aria-hidden="true">↗</span></a>
+        </nav>
+    </header>
+
+    <main id="contenido">
+        <section id="inicio" class="hero section-shell">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="status-dot"></span> PORTAFOLIO DE DESARROLLO</p>
+                <h1>Hola, soy<br><span>Nicolás Castillo.</span><br>Construyo cosas útiles con código.</h1>
+                <p class="hero-description">
+                    Desarrollador de software en formación. Me interesa convertir tareas
+                    repetitivas en herramientas sencillas, desde aplicaciones web hasta
+                    automatización y manejo de datos.
+                </p>
+                <div class="hero-actions">
+                    <a class="button button-dark" href="#proyectos">Ver mis proyectos <span aria-hidden="true">↓</span></a>
+                    <a class="button button-light" href="https://github.com/juannico654" target="_blank" rel="noopener noreferrer">
+                        Mi GitHub <span aria-hidden="true">↗</span>
+                    </a>
+                </div>
+                <div class="hero-skills" aria-label="Tecnologías">
+                    <span>JavaScript</span>
+                    <span>Python</span>
+                    <span>Desarrollo web</span>
+                </div>
+            </div>
+
+            <div class="hero-art" aria-label="Tarjeta decorativa con una muestra de código" role="img">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="code-card">
+                    <div class="code-card-top">
+                        <div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+                        <span>sobre-mi.js</span>
+                    </div>
+                    <pre><code><span class="code-purple">const</span> desarrollador = {
+  <span class="code-yellow">aprendiendo</span>: <span class="code-green">true</span>,
+  <span class="code-yellow">lenguajes</span>: [
+    <span class="code-orange">"JavaScript"</span>,
+    <span class="code-orange">"Python"</span>
+  ],
+  <span class="code-yellow">enfoque</span>: <span class="code-orange">"resolver problemas"</span>
+};</code></pre>
+                    <div class="code-card-foot">
+                        <span class="terminal-mark" aria-hidden="true">✳</span>
+                        <span>Siempre construyendo y aprendiendo</span>
+                    </div>
+                </div>
+                <span class="art-caption">IDEAS <span aria-hidden="true">→</span> SOLUCIONES</span>
+            </div>
+            <span class="hero-index" aria-hidden="true">01 / 03</span>
+        </section>
+
+        <section id="sobre-mi" class="about section-shell">
+            <div class="section-label">
+                <span>01</span>
+                <span class="label-line"></span>
+                <span>SOBRE MÍ</span>
+            </div>
+            <div class="about-content">
+                <h2>Aprender haciendo.<br><span>Mejorar en cada proyecto.</span></h2>
+                <div class="about-details">
+                    <p>
+                        Estoy formándome en desarrollo de software y aprendiendo a llevar
+                        una idea desde el problema hasta una aplicación que alguien pueda usar.
+                    </p>
+                    <p>
+                        He trabajado con JavaScript y Python, interfaces web, bases de datos
+                        y conexión entre servicios. Me importa que cada proyecto sea claro,
+                        útil y fácil de entender.
+                    </p>
+                    <div class="tech-list" aria-label="Tecnologías con las que he trabajado">
+                        <span>JavaScript</span>
+                        <span>Python</span>
+                        <span>React</span>
+                        <span>Node.js</span>
+                        <span>Flask</span>
+                        <span>MySQL</span>
+                        <span>MongoDB</span>
+                        <span>HTML &amp; CSS</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="proyectos" class="projects section-shell">
+            <div class="section-label">
+                <span>02</span>
+                <span class="label-line"></span>
+                <span>PROYECTOS DESTACADOS</span>
+            </div>
+            <div class="projects-heading">
+                <h2>Trabajo que <span>puedes explorar.</span></h2>
+                <p>Dos proyectos que muestran lo que he estado construyendo y aprendiendo.</p>
+            </div>
+
+            <div class="project-grid">
+                <article class="project-card project-card-lilac">
+                    <div class="project-topline">
+                        <span class="project-number">PROYECTO 01</span>
+                        <span class="project-symbol" aria-hidden="true">PDF</span>
+                    </div>
+                    <div class="project-illustration document-art" aria-hidden="true">
+                        <div class="document-sheet">
+                            <span class="document-fold"></span>
+                            <i></i><i></i><i></i>
+                            <b></b>
+                        </div>
+                        <div class="scan-line"></div>
+                        <span class="scan-badge">LECTURA + EXTRACCIÓN</span>
+                    </div>
+                    <div class="project-info">
+                        <p class="project-type">APLICACIÓN LOCAL · JAVASCRIPT + PYTHON</p>
+                        <h3>Lector de contratos</h3>
+                        <p>
+                            Analiza documentos PDF, permite revisar los campos extraídos y
+                            enviar a Google Sheets solo las filas seleccionadas.
+                        </p>
+                        <div class="project-tags">
+                            <span>PDF y OCR</span>
+                            <span>Google Drive</span>
+                            <span>Google Sheets</span>
+                        </div>
+                        <a class="project-link" href="https://github.com/juannico654/lector-contratos" target="_blank" rel="noopener noreferrer">
+                            Ver proyecto en GitHub <span aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="project-card project-card-mint">
+                    <div class="project-topline">
+                        <span class="project-number">PROYECTO 02</span>
+                        <span class="project-symbol" aria-hidden="true">&lt;/&gt;</span>
+                    </div>
+                    <div class="project-illustration film-art" aria-hidden="true">
+                        <div class="film-window">
+                            <div class="film-window-bar"><i></i><i></i><i></i></div>
+                            <div class="film-window-content">
+                                <span>FILM</span>
+                                <b>SCRIPT</b>
+                                <i></i>
+                            </div>
+                        </div>
+                        <span class="film-sticker">FULL<br>STACK</span>
+                    </div>
+                    <div class="project-info">
+                        <p class="project-type">APLICACIÓN WEB · REACT + NODE.JS</p>
+                        <h3>FilmScript</h3>
+                        <p>
+                            Proyecto full-stack para trabajar con guiones, con interfaz React,
+                            backend Node/Express y almacenamiento en MongoDB.
+                        </p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>Express</span>
+                            <span>MongoDB</span>
+                        </div>
+                        <a class="project-link" href="https://github.com/juannico654/FilmScriptServer" target="_blank" rel="noopener noreferrer">
+                            Ver proyecto en GitHub <span aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <a class="all-projects-link" href="https://github.com/juannico654?tab=repositories" target="_blank" rel="noopener noreferrer">
+                Explorar todos mis repositorios <span aria-hidden="true">↗</span>
+            </a>
+        </section>
+
+        <section id="contacto" class="contact section-shell">
+            <div class="contact-copy">
+                <div class="section-label section-label-light">
+                    <span>03</span>
+                    <span class="label-line"></span>
+                    <span>CONTACTO</span>
+                </div>
+                <h2>¿Tienes una idea<br>o un proyecto?</h2>
+                <p>Estoy abierto a aprender, colaborar y conversar sobre desarrollo de software.</p>
+                <a class="button button-lime" href="https://github.com/juannico654" target="_blank" rel="noopener noreferrer">
+                    Conectemos en GitHub <span aria-hidden="true">↗</span>
+                </a>
+            </div>
+            <div class="contact-decoration" aria-hidden="true">
+                <span class="contact-star">✳</span>
+                <span class="contact-orbit"></span>
+                <span class="contact-note">Construido<br>con curiosidad.</span>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="wordmark" href="#inicio">
+            <span class="wordmark-icon" aria-hidden="true">NC</span>
+            <span>Nicolás Castillo</span>
+        </a>
+        <p>Hecho para aprender, compartir y seguir creciendo.</p>
+        <a href="https://github.com/juannico654" target="_blank" rel="noopener noreferrer">
+            GitHub <span aria-hidden="true">↗</span>
+        </a>
+    </footer>
+</body>
+</html>
