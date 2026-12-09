@@ -814,6 +814,13 @@ h1 span {
     gap: 8px;
 }
 
+.contact-hint {
+    margin: 3px 2px 0;
+    color: #aeb5a8;
+    font-size: 9px;
+    line-height: 1.55;
+}
+
 .contact-method {
     display: flex;
     min-width: 0;
